@@ -13,7 +13,7 @@
 
 ---
 
-##  About Me
+##  About MYSELF
 
 I am Sanjana Sharma, a **Bachelor of Computer Applications (BCA)** student specializing in **Artificial Intelligence & Data Science** at the **School of Computing, Graphic Era Hill University, Bhimtal**.
 
