@@ -70,16 +70,6 @@ I enjoy working across the complete data workflow, from cleaning and querying da
 ---
 
 ##  Featured Projects
-
-###  Facial Expression Recognition Web Application
-*BCA Final Year Project*
-
-A web application that recognizes human facial expressions from images using a **Convolutional Neural Network (CNN)** trained on the **FER2013** dataset.
-
-- **Tech Stack:** Python, TensorFlow/Keras, OpenCV, Flask
-- **Highlights:** Image preprocessing, CNN model training, face detection, web interface for predictions
--  **Repository:** [View Project](https://github.com/sanjanasharmaa09-commits/https:/superstore-sales-intelligence)
-
 ---
 
 ###  E-Commerce Customer Churn & Retention Intelligence System
